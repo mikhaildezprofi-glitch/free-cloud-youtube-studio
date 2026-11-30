@@ -1,301 +1,322 @@
 {
-  "updated_at": "2026-11-29T14:11:54Z",
+  "updated_at": "2026-11-30T16:52:10Z",
   "topics": {
-    "фулхэм – борнмут": {
-      "topic": "фулхэм – борнмут",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
-      "regions": [
-        "KZ",
-        "RU"
-      ]
-    },
-    "крылья советов – динамо москва": {
-      "topic": "крылья советов – динамо москва",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
-      "regions": [
-        "KZ",
-        "RU"
-      ]
-    },
-    "витор роке": {
-      "topic": "витор роке",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "преступление": {
+      "topic": "преступление",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "KZ"
       ]
     },
-    "брайтон – ньюкасл юнайтед": {
-      "topic": "брайтон – ньюкасл юнайтед",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
-      "regions": [
-        "KZ",
-        "RU"
-      ]
-    },
-    "кристал пэлас – халл сити": {
-      "topic": "кристал пэлас – халл сити",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "министерство обороны": {
+      "topic": "министерство обороны",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "KZ"
       ]
     },
-    "сассуоло – наполи": {
-      "topic": "сассуоло – наполи",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "yarınki hava durumu": {
+      "topic": "yarınki hava durumu",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "KZ"
       ]
     },
-    "сандерленд – тоттенхэм": {
-      "topic": "сандерленд – тоттенхэм",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "жулдыз абдукаримова": {
+      "topic": "жулдыз абдукаримова",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "KZ"
       ]
     },
-    "ска – салават юлаев": {
-      "topic": "ска – салават юлаев",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "факел – спартак-москва": {
+      "topic": "факел – спартак-москва",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "KZ"
       ]
     },
-    "эюпспор – истанбул башакшехир": {
-      "topic": "эюпспор – истанбул башакшехир",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "гёзтепе – трабзонспор": {
+      "topic": "гёзтепе – трабзонспор",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "KZ"
       ]
     },
-    "30 ноября": {
-      "topic": "30 ноября",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "испания u-17 – узбекистан u-17": {
+      "topic": "испания u-17 – узбекистан u-17",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "KZ"
       ]
     },
-    "интеллект": {
-      "topic": "интеллект",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "торговля людьми": {
+      "topic": "торговля людьми",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
+      "regions": [
+        "KZ"
+      ]
+    },
+    "александр фролов актер": {
+      "topic": "александр фролов актер",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
+      "regions": [
+        "KZ"
+      ]
+    },
+    "хоккеист": {
+      "topic": "хоккеист",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
+      "regions": [
+        "KZ"
+      ]
+    },
+    "нил робертсон": {
+      "topic": "нил робертсон",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "RU"
       ]
     },
-    "спартак кострома – челябинск": {
-      "topic": "спартак кострома – челябинск",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "сочи – адмирал": {
+      "topic": "сочи – адмирал",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "RU"
       ]
     },
-    "осер – марсель": {
-      "topic": "осер – марсель",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "id software": {
+      "topic": "id software",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "RU"
       ]
     },
-    "мурманская область": {
-      "topic": "мурманская область",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "матч тв программа": {
+      "topic": "матч тв программа",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "RU"
       ]
     },
-    "арсенал манчестер сити": {
-      "topic": "арсенал манчестер сити",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "матч премьер": {
+      "topic": "матч премьер",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "RU"
       ]
     },
-    "северсталь – локомотив": {
-      "topic": "северсталь – локомотив",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "динамо москва – торпедо": {
+      "topic": "динамо москва – торпедо",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "RU"
       ]
     },
-    "apple iphone duo": {
-      "topic": "apple iphone duo",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "каттер готье": {
+      "topic": "каттер готье",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "RU"
       ]
     },
-    "jon ossoff": {
-      "topic": "jon ossoff",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "оползень": {
+      "topic": "оползень",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
+      "regions": [
+        "RU"
+      ]
+    },
+    "николя саркози": {
+      "topic": "николя саркози",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
+      "regions": [
+        "RU"
+      ]
+    },
+    "petrochina": {
+      "topic": "petrochina",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
+      "regions": [
+        "RU"
+      ]
+    },
+    "trabzonspor": {
+      "topic": "trabzonspor",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "nfl on tv today": {
-      "topic": "nfl on tv today",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "cancer": {
+      "topic": "cancer",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "fulham vs bournemouth": {
-      "topic": "fulham vs bournemouth",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "cook islands": {
+      "topic": "cook islands",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "ben stiller": {
-      "topic": "ben stiller",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "apple music replay 2026": {
+      "topic": "apple music replay 2026",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "brighton vs newcastle": {
-      "topic": "brighton vs newcastle",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "nicolas sarkozy": {
+      "topic": "nicolas sarkozy",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "severance": {
-      "topic": "severance",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "u17 world cup": {
+      "topic": "u17 world cup",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "sassuolo - napoli": {
-      "topic": "sassuolo - napoli",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "coach cyber monday": {
+      "topic": "coach cyber monday",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "lil wayne son football game georgia": {
-      "topic": "lil wayne son football game georgia",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "free coffee dunkin code": {
+      "topic": "free coffee dunkin code",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "pat freiermuth": {
-      "topic": "pat freiermuth",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "ageing": {
+      "topic": "ageing",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "cbs news sunday morning cbs news sunday morning": {
-      "topic": "cbs news sunday morning cbs news sunday morning",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "ann wilson": {
+      "topic": "ann wilson",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "US"
       ]
     },
-    "peter mandelson": {
-      "topic": "peter mandelson",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "merseyside": {
+      "topic": "merseyside",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "swansea manager": {
-      "topic": "swansea manager",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "andrew tate": {
+      "topic": "andrew tate",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "spurs fixtures": {
-      "topic": "spurs fixtures",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "somalia": {
+      "topic": "somalia",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "liverpool everyon": {
-      "topic": "liverpool everyon",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "minister": {
+      "topic": "minister",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "russian mediterranean convoy turns back": {
-      "topic": "russian mediterranean convoy turns back",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "mindseye": {
+      "topic": "mindseye",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "motogp": {
-      "topic": "motogp",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "fa vase": {
+      "topic": "fa vase",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "lech poznań – pogoń szczecin": {
-      "topic": "lech poznań – pogoń szczecin",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "ricky evans": {
+      "topic": "ricky evans",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "alex marquez": {
-      "topic": "alex marquez",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "influenza": {
+      "topic": "influenza",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "ronald araújo": {
-      "topic": "ronald araújo",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "göztepe vs trabzonspor": {
+      "topic": "göztepe vs trabzonspor",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
     },
-    "trey nyoni": {
-      "topic": "trey nyoni",
-      "last_seen": "2026-11-29T14:11:54Z",
-      "first_seen": "2026-11-29T14:11:54Z",
+    "billy loughnane": {
+      "topic": "billy loughnane",
+      "last_seen": "2026-11-30T16:52:10Z",
+      "first_seen": "2026-11-30T16:52:10Z",
       "regions": [
         "GB"
       ]
