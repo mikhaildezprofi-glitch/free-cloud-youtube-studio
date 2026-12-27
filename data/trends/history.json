@@ -1,322 +1,315 @@
 {
-  "updated_at": "2026-12-26T11:38:40Z",
+  "updated_at": "2026-12-27T11:45:21Z",
   "topics": {
-    "сжиженный природный газ": {
-      "topic": "сжиженный природный газ",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "авангард – динамо москва": {
+      "topic": "авангард – динамо москва",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
+      "regions": [
+        "KZ",
+        "RU"
+      ]
+    },
+    "обгон": {
+      "topic": "обгон",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "антифрод": {
-      "topic": "антифрод",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "великобритания": {
+      "topic": "великобритания",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "задержание": {
-      "topic": "задержание",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "anthropic": {
+      "topic": "anthropic",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "криштиану роналду": {
-      "topic": "криштиану роналду",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "новый год": {
+      "topic": "новый год",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "рыбакина": {
-      "topic": "рыбакина",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "увольнение": {
+      "topic": "увольнение",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "максим самородов": {
-      "topic": "максим самородов",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "казахстанская премьер-лига": {
+      "topic": "казахстанская премьер-лига",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "qazaqstan": {
-      "topic": "qazaqstan",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "оливье рецепт": {
+      "topic": "оливье рецепт",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "geforce": {
-      "topic": "geforce",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "ядерное оружие": {
+      "topic": "ядерное оружие",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "аббас аракчи": {
-      "topic": "аббас аракчи",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "социальная поддержка": {
+      "topic": "социальная поддержка",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "KZ"
       ]
     },
-    "теплоэлектроцентраль": {
-      "topic": "теплоэлектроцентраль",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
-      "regions": [
-        "KZ"
-      ]
-    },
-    "пуск ракеты": {
-      "topic": "пуск ракеты",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "джо роган": {
+      "topic": "джо роган",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "салават юлаев – автомобилист": {
-      "topic": "салават юлаев – автомобилист",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "ленинградская область": {
+      "topic": "ленинградская область",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "евро-футбол": {
-      "topic": "евро-футбол",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "дюна: часть третья": {
+      "topic": "дюна: часть третья",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "данил голубенко": {
-      "topic": "данил голубенко",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "нижегородская область": {
+      "topic": "нижегородская область",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "министерство иностранных дел российской федерации": {
-      "topic": "министерство иностранных дел российской федерации",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "пресс-секретарь президента россии": {
+      "topic": "пресс-секретарь президента россии",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "пс-90а": {
-      "topic": "пс-90а",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "александр стубб": {
+      "topic": "александр стубб",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "игра престолов": {
-      "topic": "игра престолов",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "нтв": {
+      "topic": "нтв",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "динамо – енисей": {
-      "topic": "динамо – енисей",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "трактор – нефтехимик": {
+      "topic": "трактор – нефтехимик",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "финансы": {
-      "topic": "финансы",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "операция": {
+      "topic": "операция",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "RU"
       ]
     },
-    "президент сербии": {
-      "topic": "президент сербии",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
-      "regions": [
-        "RU"
-      ]
-    },
-    "lawsuit": {
-      "topic": "lawsuit",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "las vegas weather": {
+      "topic": "las vegas weather",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "rob manfred": {
-      "topic": "rob manfred",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "wnba": {
+      "topic": "wnba",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "marilee burt": {
-      "topic": "marilee burt",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "kylie jenner": {
+      "topic": "kylie jenner",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "illinois football": {
-      "topic": "illinois football",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "sam elliott": {
+      "topic": "sam elliott",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "pointclickcare outage": {
-      "topic": "pointclickcare outage",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "elizabeth hurley christmas photo": {
+      "topic": "elizabeth hurley christmas photo",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "philadelphia phillies": {
-      "topic": "philadelphia phillies",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "truck": {
+      "topic": "truck",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "milwaukee brewers": {
-      "topic": "milwaukee brewers",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "megan fox": {
+      "topic": "megan fox",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "what time does walmart open today": {
-      "topic": "what time does walmart open today",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "the walking dead": {
+      "topic": "the walking dead",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "nfl games yesterday": {
-      "topic": "nfl games yesterday",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "patriots vs jets": {
+      "topic": "patriots vs jets",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "kate beckinsale": {
-      "topic": "kate beckinsale",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "frank ocean": {
+      "topic": "frank ocean",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "US"
       ]
     },
-    "aston villa vs leeds": {
-      "topic": "aston villa vs leeds",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "jordan cox": {
+      "topic": "jordan cox",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "trail hunting": {
-      "topic": "trail hunting",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "lucas tindall christmas debut": {
+      "topic": "lucas tindall christmas debut",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "six nations championship": {
-      "topic": "six nations championship",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "gus atkinson": {
+      "topic": "gus atkinson",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "sydney weather flooding": {
-      "topic": "sydney weather flooding",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "chinese new year 2027": {
+      "topic": "chinese new year 2027",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "man utd january transfer priorities": {
-      "topic": "man utd january transfer priorities",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "hearts vs hibernian": {
+      "topic": "hearts vs hibernian",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "king george race": {
-      "topic": "king george race",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "m25 traffic": {
+      "topic": "m25 traffic",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "darwin nunez": {
-      "topic": "darwin nunez",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "nicola walker": {
+      "topic": "nicola walker",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "uk euromillions jackpot winner christmas": {
-      "topic": "uk euromillions jackpot winner christmas",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "twilight": {
+      "topic": "twilight",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "weather liverpool": {
-      "topic": "weather liverpool",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "entertainment": {
+      "topic": "entertainment",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
     },
-    "flood warning": {
-      "topic": "flood warning",
-      "last_seen": "2026-12-26T11:38:40Z",
-      "first_seen": "2026-12-26T11:38:40Z",
+    "credit card debt": {
+      "topic": "credit card debt",
+      "last_seen": "2026-12-27T11:45:21Z",
+      "first_seen": "2026-12-27T11:45:21Z",
       "regions": [
         "GB"
       ]
