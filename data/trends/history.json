@@ -1,322 +1,322 @@
 {
-  "updated_at": "2026-12-31T13:02:34Z",
+  "updated_at": "2027-01-01T13:37:07Z",
   "topics": {
-    "паспорт": {
-      "topic": "паспорт",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "2 января": {
+      "topic": "2 января",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "tengrinews": {
-      "topic": "tengrinews",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "маколей калкин": {
+      "topic": "маколей калкин",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "мстители: доктор дум": {
-      "topic": "мстители: доктор дум",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "чебурашка 3": {
+      "topic": "чебурашка 3",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "имя": {
-      "topic": "имя",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "хоккеист": {
+      "topic": "хоккеист",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "один дома смотреть": {
-      "topic": "один дома смотреть",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "су-34": {
+      "topic": "су-34",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "ultimate fighting championship": {
-      "topic": "ultimate fighting championship",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "безвизовый режим": {
+      "topic": "безвизовый режим",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "салют": {
-      "topic": "салют",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "фейерверк": {
+      "topic": "фейерверк",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "один дома 1": {
-      "topic": "один дома 1",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "сборная канады по хоккею с шайбой": {
+      "topic": "сборная канады по хоккею с шайбой",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "2026": {
-      "topic": "2026",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "валюта": {
+      "topic": "валюта",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "доллар сша": {
-      "topic": "доллар сша",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "монета": {
+      "topic": "монета",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "KZ"
       ]
     },
-    "франция": {
-      "topic": "франция",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "неом – аль-ахли джидда": {
+      "topic": "неом – аль-ахли джидда",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "прокурор": {
-      "topic": "прокурор",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "цифровой рубль": {
+      "topic": "цифровой рубль",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "аль-иттифак – аль-фейха": {
-      "topic": "аль-иттифак – аль-фейха",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "социальные выплаты": {
+      "topic": "социальные выплаты",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "люк уилкшир": {
-      "topic": "люк уилкшир",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "аль-хиляль": {
+      "topic": "аль-хиляль",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "китайский новый год 2027": {
-      "topic": "китайский новый год 2027",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "новогодний камеди клаб 2027": {
+      "topic": "новогодний камеди клаб 2027",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "10 января": {
-      "topic": "10 января",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "абха – аль-фатех": {
+      "topic": "абха – аль-фатех",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "взятка": {
-      "topic": "взятка",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "мирлинд даку": {
+      "topic": "мирлинд даку",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "гонконг": {
-      "topic": "гонконг",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "калининградская область": {
+      "topic": "калининградская область",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "камаз": {
-      "topic": "камаз",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "гармаш": {
+      "topic": "гармаш",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "лунный календарь": {
-      "topic": "лунный календарь",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "о чём говорит смоленск": {
+      "topic": "о чём говорит смоленск",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "RU"
       ]
     },
-    "ryan seacrest": {
-      "topic": "ryan seacrest",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "2027 nascar cup series schedule": {
+      "topic": "2027 nascar cup series schedule",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "dylan dreyer": {
-      "topic": "dylan dreyer",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "things not to do on new years day": {
+      "topic": "things not to do on new years day",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "kyle busch": {
-      "topic": "kyle busch",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "is kroger open today": {
+      "topic": "is kroger open today",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "wcco staff departures": {
-      "topic": "wcco staff departures",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "christian horner": {
+      "topic": "christian horner",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "new year's eve events near me": {
-      "topic": "new year's eve events near me",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "british royal family 2027 challenges": {
+      "topic": "british royal family 2027 challenges",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "trump account deadline": {
-      "topic": "trump account deadline",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "championship": {
+      "topic": "championship",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "plane crashed": {
-      "topic": "plane crashed",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "ohio lottery": {
+      "topic": "ohio lottery",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "supermarket chain": {
-      "topic": "supermarket chain",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "formula 1": {
+      "topic": "formula 1",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "togo": {
-      "topic": "togo",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "malfeasance in office": {
+      "topic": "malfeasance in office",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "power ball": {
-      "topic": "power ball",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "brandon gill": {
+      "topic": "brandon gill",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "US"
       ]
     },
-    "trump iran news": {
-      "topic": "trump iran news",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "kyran thrax": {
+      "topic": "kyran thrax",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "lamine camara": {
-      "topic": "lamine camara",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "cinema": {
+      "topic": "cinema",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "max dowman": {
-      "topic": "max dowman",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "arsenal transfer news": {
+      "topic": "arsenal transfer news",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "alex scott": {
-      "topic": "alex scott",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "bank of england": {
+      "topic": "bank of england",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "sovereign trust guernsey pilot payout": {
-      "topic": "sovereign trust guernsey pilot payout",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "nottingham forest f.c.": {
+      "topic": "nottingham forest f.c.",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "adelaide strikers vs melbourne stars standings": {
-      "topic": "adelaide strikers vs melbourne stars standings",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "uk climate crisis 2027": {
+      "topic": "uk climate crisis 2027",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "man utd transfer news romano": {
-      "topic": "man utd transfer news romano",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "tom pidcock": {
+      "topic": "tom pidcock",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "irish passport": {
-      "topic": "irish passport",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "m1 closure": {
+      "topic": "m1 closure",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "minimum wage": {
-      "topic": "minimum wage",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "love island all stars": {
+      "topic": "love island all stars",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
     },
-    "grand theft auto": {
-      "topic": "grand theft auto",
-      "last_seen": "2026-12-31T13:02:34Z",
-      "first_seen": "2026-12-31T13:02:34Z",
+    "winter weather postpones efl games": {
+      "topic": "winter weather postpones efl games",
+      "last_seen": "2027-01-01T13:37:07Z",
+      "first_seen": "2027-01-01T13:37:07Z",
       "regions": [
         "GB"
       ]
